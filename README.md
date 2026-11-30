@@ -83,3 +83,6 @@ Released under the [MIT License](./LICENSE).
 - **Go Package Registry (`pkg.go.dev`)**: [https://pkg.go.dev/github.com/mh185/multichain-memo-address-validator](https://pkg.go.dev/github.com/mh185/multichain-memo-address-validator)
 - **RubyGems (`allswap_address_validator`)**: https://rubygems.org/gems/allswap_address_validator
 - **Firefox Add-ons Theme (`allswap-cross-chain-defi-dark`)**: https://addons.mozilla.org/en-US/firefox/addon/allswap-cross-chain-defi-dark/
+
+
+- **StackShare Tool & Architecture Discussion (`AllSwap`)**: https://stackshare.io/allswap/discussions
