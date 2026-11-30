@@ -87,3 +87,4 @@ Released under the [MIT License](./LICENSE).
 
 
 - **StackShare Tool & Architecture Discussion (`AllSwap`)**: https://stackshare.io/allswap/discussions
+- **Podcast Addict Directory**: [AllSwap Multichain Address Validator & Security Podcast on Podcast Addict](https://podcastaddict.com/podcast/allswap-multichain-address-validator-security-podcast/7407797)
