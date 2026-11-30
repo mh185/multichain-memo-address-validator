@@ -81,32 +81,5 @@ Released under the [MIT License](./LICENSE).
 
 ### Package Registries & Multi-Language SDKs
 - **Go Package Registry (`pkg.go.dev`)**: [https://pkg.go.dev/github.com/mh185/multichain-memo-address-validator](https://pkg.go.dev/github.com/mh185/multichain-memo-address-validator)
-- **Rust Crate (`crates.io`)**: [https://crates.io/crates/multichain-memo-address-validator](https://crates.io/crates/multichain-memo-address-validator)
-- **Rust API Documentation (`docs.rs`)**: [https://docs.rs/crate/multichain-memo-address-validator/latest](https://docs.rs/crate/multichain-memo-address-validator/latest)
-- **Lib.rs Rust Index (`lib.rs`)**: [https://lib.rs/crates/multichain-memo-address-validator](https://lib.rs/crates/multichain-memo-address-validator)
-- **Yarn Package Manager (`yarnpkg.com`)**: [https://yarnpkg.com/package?name=allswap-crosschain-validator](https://yarnpkg.com/package?name=allswap-crosschain-validator)
-- **npmx Package Explorer (`npmx.dev`)**: [https://npmx.dev/package/allswap-crosschain-validator](https://npmx.dev/package/allswap-crosschain-validator)
-- **npmmirror Registry (`npmmirror.com`)**: [https://npmmirror.com/package/allswap-crosschain-validator](https://npmmirror.com/package/allswap-crosschain-validator)
-- **npm Trends (`npmtrends.com`)**: [https://www.npmtrends.com/allswap-crosschain-validator](https://www.npmtrends.com/allswap-crosschain-validator)
-- **Node-RED Flow Library (`flows.nodered.org`)**: [https://flows.nodered.org/node/node-red-contrib-allswap-validator](https://flows.nodered.org/node/node-red-contrib-allswap-validator)
-- **JitPack JVM Repository (`jitpack.io`)**: [https://jitpack.io/#mh185/multichain-memo-address-validator](https://jitpack.io/#mh185/multichain-memo-address-validator)
-
-### API Specifications, Containers, AI/MCP Skills & Code Forges
-- **Apidog OpenAPI 3.1 Documentation (`apidog.io`)**: [https://allswap-partner-api-v2.apidog.io/](https://allswap-partner-api-v2.apidog.io/)
-- **Postman Public API Network (`postman.com`)**: [https://www.postman.com/allswapio](https://www.postman.com/allswapio)
-- **RapidAPI Hub (`rapidapi.com`)**: [https://rapidapi.com/%E5%8F%AD%E4%BC%8D%E5%B9%BA/api/allswap-partner-api-v2](https://rapidapi.com/%E5%8F%AD%E4%BC%8D%E5%B9%BA/api/allswap-partner-api-v2)
-- **Docker Hub Container Registry (`hub.docker.com`)**: [https://hub.docker.com/r/yaobawu/allswap-address-validator](https://hub.docker.com/r/yaobawu/allswap-address-validator)
-- **Artifact Hub CNCF Policy Package (`artifacthub.io`)**: [https://artifacthub.io/packages/opa/allswap-address-validator/allswap-address-validator](https://artifacthub.io/packages/opa/allswap-address-validator/allswap-address-validator)
-- **ClawHub AI Skill Registry (`clawhub.ai`)**: [https://clawhub.ai/mh185/skills/multichain-memo-address-validator](https://clawhub.ai/mh185/skills/multichain-memo-address-validator)
-- **360 SkillHub (`skillhub.360.com`)**: [https://skillhub.360.com/skills/mh185/multichain-memo-address-validator](https://skillhub.360.com/skills/mh185/multichain-memo-address-validator)
-- **Codeberg Git Repository (`codeberg.org`)**: [https://codeberg.org/allswapio/multichain-memo-address-validator](https://codeberg.org/allswapio/multichain-memo-address-validator)
-- **Ubuntu Launchpad Project (`launchpad.net`)**: [https://launchpad.net/multichain-memo-address-validator](https://launchpad.net/multichain-memo-address-validator)
-- **Black Duck Open Hub (`openhub.net`)**: [https://openhub.net/p/multichain-memo-address-validator](https://openhub.net/p/multichain-memo-address-validator)
-- **CodeSandbox Interactive Sandbox (`codesandbox.io`)**: [https://codesandbox.io/p/sandbox/github/mh185/multichain-memo-address-validator](https://codesandbox.io/p/sandbox/github/mh185/multichain-memo-address-validator)
-- **DeepWiki Architecture Documentation (`deepwiki.com`)**: [https://deepwiki.com/mh185/multichain-memo-address-validator](https://deepwiki.com/mh185/multichain-memo-address-validator)
-
-### Technical Articles & Web3 Ecosystem Directories
-- **DEV Community Architecture Article (`dev.to`)**: [https://dev.to/allswapio/46-chain-address-validation-non-custodial-cross-chain-swap-routing-architecture-1033](https://dev.to/allswapio/46-chain-address-validation-non-custodial-cross-chain-swap-routing-architecture-1033)
-- **DoraHacks BUIDL (`dorahacks.io`)**: [https://dorahacks.io/build/51944](https://dorahacks.io/build/51944)
-- **SaaSHub Product Directory (`saashub.com`)**: [https://www.saashub.com/allswap-address-validator](https://www.saashub.com/allswap-address-validator)
-- **Velog Technical Overview (`velog.io`)**: [https://velog.io/@yaobawu66/about](https://velog.io/@yaobawu66/about)
+- **RubyGems (`allswap_address_validator`)**: https://rubygems.org/gems/allswap_address_validator
+- **Firefox Add-ons Theme (`allswap-cross-chain-defi-dark`)**: https://addons.mozilla.org/en-US/firefox/addon/allswap-cross-chain-defi-dark/
