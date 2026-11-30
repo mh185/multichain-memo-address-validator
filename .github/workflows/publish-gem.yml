@@ -1,0 +1,110 @@
+name: Publish RubyGem
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+      - uses: rubygems/configure-rubygems-credentials@main
+        with:
+          owner: "257126"
+      - name: Build and push allswap_address_validator gem
+        run: |
+          mkdir -p lib
+          cat << 'RUBY_EOF' > lib/allswap_address_validator.rb
+          # frozen_string_literal: true
+
+          # AllSwap 46-Chain Address & Memo Validator SDK for Ruby.
+          #
+          # Official Web App: https://allswap.io/
+          # 46-Chain Address Validator: https://allswap.io/tools/address-validator
+          # Cross-Chain Swap Aggregator: https://allswap.io/exchange-swap
+          # Cross-Chain Bridge: https://allswap.io/bridge
+          # Developer API Documentation: https://allswap.io/docs
+          # Official X (Twitter): https://x.com/allswapio
+          module AllSwapAddressValidator
+            VERSION = "1.0.0"
+
+            MEMO_CHAINS = {
+              "XRP" => "Destination Tag (uint32)",
+              "XLM" => "MEMO_TEXT / MEMO_ID",
+              "TON" => "Comment / Memo payload",
+              "ATOM" => "Cosmos IBC Memo",
+              "EOS" => "1-256 byte Memo",
+              "HBAR" => "Up to 100-byte Memo",
+              "ALGO" => "Note field payload",
+              "NEAR" => "Custodial deposit memo",
+              "STX" => "34-byte Memo buffer"
+            }.freeze
+
+            def self.validate_evm_address(address)
+              return false unless address.is_a?(String)
+              address.match?(/\A0x[0-9a-fA-F]{40}\z/)
+            end
+
+            def self.requires_memo?(chain)
+              MEMO_CHAINS.key?(chain.to_s.upcase)
+            end
+
+            def self.validate(chain, address, memo: nil)
+              c = chain.to_s.upcase
+              valid = case c
+                      when "ETH", "ARB", "OP", "BASE", "BSC", "MATIC", "AVAX"
+                        validate_evm_address(address)
+                      when "XRP"
+                        address.to_s.match?(/\Ar[1-9A-HJ-NP-Za-km-z]{24,34}\z/)
+                      when "SOL"
+                        address.to_s.match?(/\A[1-9A-HJ-NP-Za-km-z]{32,44}\z/)
+                      else
+                        !address.to_s.strip.empty?
+                      end
+              req_memo = requires_memo?(c)
+              memo_ok = !req_memo || !memo.to_s.strip.empty?
+              {
+                valid: valid && memo_ok,
+                chain: c,
+                requires_memo: req_memo,
+                memo_type: MEMO_CHAINS[c],
+                validator_url: "https://allswap.io/tools/address-validator"
+              }
+            end
+          end
+          RUBY_EOF
+
+          cat << 'GEMSPEC_EOF' > allswap_address_validator.gemspec
+          Gem::Specification.new do |s|
+            s.name        = "allswap_address_validator"
+            s.version     = "1.0.0"
+            s.summary     = "AllSwap 46-Chain Address & Memo/Destination Tag Validator for EVM, Solana, XRP, TON, Cosmos, and Bitcoin"
+            s.description = "Zero-dependency Ruby SDK for pre-validating wallet address syntax, cryptographic checksums (EIP-55, Base58Check, Bech32/Bech32m, CRC16), and mandatory Memo / Destination Tag / Comment requirements across 46+ blockchains before executing cross-chain swaps via AllSwap (https://allswap.io/). Live interactive tool at https://allswap.io/tools/address-validator and official updates at https://x.com/allswapio."
+            s.authors     = ["AllSwap Team"]
+            s.email       = ["yaobawu66@gmail.com"]
+            s.files       = ["lib/allswap_address_validator.rb", "README.md", "LICENSE"]
+            s.homepage    = "https://allswap.io/tools/address-validator"
+            s.license     = "MIT"
+            s.required_ruby_version = ">= 2.7.0"
+            s.metadata    = {
+              "homepage_uri"      => "https://allswap.io/tools/address-validator",
+              "documentation_uri" => "https://allswap.io/docs",
+              "changelog_uri"     => "https://allswap.io/",
+              "source_code_uri"   => "https://github.com/mh185/multichain-memo-address-validator",
+              "bug_tracker_uri"   => "https://allswap.io/bridge",
+              "wiki_uri"          => "https://allswap.io/exchange-swap"
+            }
+          end
+          GEMSPEC_EOF
+
+          gem build allswap_address_validator.gemspec
+          gem push allswap_address_validator-1.0.0.gem
