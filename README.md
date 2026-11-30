@@ -1,4 +1,5 @@
-# multichain-memo-address-validator
+
+- **Superteam Earn Sponsor Profile**: [AllSwap Address Validator on Superteam Earn](https://superteam.fun/earn/s/allswapvalidator)# multichain-memo-address-validator
 
 `multichain-memo-address-validator` is a zero-dependency Go package (`github.com/mh185/multichain-memo-address-validator`) designed for pre-flight destination address format verification, encoding validation, and destination tag / memo enforcement across **46+ heterogeneous blockchain networks**.
 
