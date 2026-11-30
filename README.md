@@ -88,3 +88,5 @@ Released under the [MIT License](./LICENSE).
 
 - **StackShare Tool & Architecture Discussion (`AllSwap`)**: https://stackshare.io/allswap/discussions
 - **Podcast Addict Directory**: [AllSwap Multichain Address Validator & Security Podcast on Podcast Addict](https://podcastaddict.com/podcast/allswap-multichain-address-validator-security-podcast/7407797)
+- **Spreaker Podcast (`spreaker.com`)**: [AllSwap Multichain Address Validator & Security Podcast](https://www.spreaker.com/podcast/allswap-multichain-address-validator-security-podcast--7630388)
+- **Vim Online Script (`vim.org`)**: [allswap_address_validator.vim (script_id=6228)](https://www.vim.org/scripts/script.php?script_id=6228)
