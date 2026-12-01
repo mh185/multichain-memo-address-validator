@@ -90,3 +90,10 @@ Released under the [MIT License](./LICENSE).
 - **Podcast Addict Directory**: [AllSwap Multichain Address Validator & Security Podcast on Podcast Addict](https://podcastaddict.com/podcast/allswap-multichain-address-validator-security-podcast/7407797)
 - **Spreaker Podcast (`spreaker.com`)**: [AllSwap Multichain Address Validator & Security Podcast](https://www.spreaker.com/podcast/allswap-multichain-address-validator-security-podcast--7630388)
 - **Vim Online Script (`vim.org`)**: [allswap_address_validator.vim (script_id=6228)](https://www.vim.org/scripts/script.php?script_id=6228)
+
+
+- **Notist Technical Presentation (noti.st)**: [Pre-Flight Security Across 46 Blockchains](https://noti.st/mh185/KDrkvt/pre-flight-security-across-46-blockchains-multi-chain-address-checksum-memo-validation)
+- **AllSwap MCP & Address Validator Docs (Docusaurus)**: [https://mh185.github.io/allswap-mcp-docs/](https://mh185.github.io/allswap-mcp-docs/)
+- **C++17 Header-Only Library (Bazel / vcpkg)**: [https://github.com/mh185/allswap-address-validator-cpp](https://github.com/mh185/allswap-address-validator-cpp)
+- **OCaml Zero-Dependency Library (OPAM)**: [https://github.com/mh185/allswap-address-validator-ocaml](https://github.com/mh185/allswap-address-validator-ocaml)
+- **Valibot Schema Integration**: [valibot/README.md](https://github.com/mh185/multichain-memo-address-validator/tree/main/valibot)
