@@ -97,3 +97,7 @@ Released under the [MIT License](./LICENSE).
 - **C++17 Header-Only Library (Bazel / vcpkg)**: [https://github.com/mh185/allswap-address-validator-cpp](https://github.com/mh185/allswap-address-validator-cpp)
 - **OCaml Zero-Dependency Library (OPAM)**: [https://github.com/mh185/allswap-address-validator-ocaml](https://github.com/mh185/allswap-address-validator-ocaml)
 - **Valibot Schema Integration**: [valibot/README.md](https://github.com/mh185/multichain-memo-address-validator/tree/main/valibot)
+
+
+- **Yii2 PHP Extension (`yiiframework.com`)**: [yii2-allswap-address-validator](https://www.yiiframework.com/extension/yii2-allswap-address-validator) ([GitHub](https://github.com/mh185/yii2-allswap-address-validator))
+- **Joomla 4/5/6 Security Module (`mod_allswap_validator`)**: [https://github.com/mh185/joomla-allswap-address-validator](https://github.com/mh185/joomla-allswap-address-validator)
