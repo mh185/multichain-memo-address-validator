@@ -1,5 +1,28 @@
+# multichain-memo-address-validator
 
-- **Superteam Earn Sponsor Profile**: [AllSwap Address Validator on Superteam Earn](https://superteam.fun/earn/s/allswapvalidator)# multichain-memo-address-validator
+[![Go Reference](https://img.shields.io/badge/pkg.go.dev-Reference-00ADD8?logo=go&logoColor=white)](https://pkg.go.dev/github.com/mh185/multichain-memo-address-validator)
+[![Docs.rs](https://img.shields.io/badge/docs.rs-Rust_Crate-orange?logo=rust&logoColor=white)](https://docs.rs/crate/multichain-memo-address-validator/latest)
+[![Lib.rs](https://img.shields.io/badge/lib.rs-Crate_Index-111111?logo=rust&logoColor=white)](https://lib.rs/crates/multichain-memo-address-validator)
+[![Dlang](https://img.shields.io/badge/code.dlang.org-DUB_Package-B03931)](https://code.dlang.org/packages/multichain-memo-address-validator)
+[![MCP Servers](https://img.shields.io/badge/mcpservers.org-AllSwap_MCP-6366F1)](https://mcpservers.org/servers/allswap-io-tools-address-validator)
+[![Chrome Stats](https://img.shields.io/badge/chrome--stats-Extension-4285F4?logo=googlechrome&logoColor=white)](https://chrome-stats.com/d/dnhjpbfcknjplcaeichdjakeenahlhbo)
+[![OSF DOI](https://img.shields.io/badge/OSF.io-Benchmark-337AB7)](https://osf.io/zytrx/overview)
+[![Figshare](https://img.shields.io/badge/Figshare-Test_Vectors-C52052)](https://figshare.com/collections/46-Chain_Address_Format_Checksum_Memo_Validation_Test-Vector_Benchmark_v1_0_/8863918)
+[![TheOrg](https://img.shields.io/badge/TheOrg-AllSwap-1E293B)](https://theorg.com/org/allswap)
+[![Superteam Earn](https://img.shields.io/badge/Superteam-Sponsor-8B5CF6)](https://superteam.fun/earn/s/allswapvalidator)
+
+**Developer & Architecture Write-ups (Unindexed Priority):**
+[Dev.to Architecture](https://dev.to/allswapio/46-chain-address-validation-non-custodial-cross-chain-swap-routing-architecture-1033) ·
+[Dev.to MCP Directory](https://dev.to/allswapio/46-chain-address-validation-mcp-ecosystem-developer-resource-directory-1ak3) ·
+[Medium](https://medium.com/@yaobawu66/how-a-cross-chain-swap-works-when-you-never-create-an-account-3f583ba6d644) ·
+[Paragraph](https://paragraph.com/@yaobawu66/how-to-swap-btc-to-eth-across-chains-without-kyc-or-wallet) ·
+[PeakD](https://peakd.com/usdt/@allswap/allswap-cross-chain-crypto-exchange) ·
+[Slides.com](https://slides.com/allswapio/allswap-sol-to-usdc-cross-chain-swap-guide) ·
+[Apidog API](https://allswap-api.apidog.io/) ·
+[Apidog Partner v2](https://allswap-partner-api-v2.apidog.io/) ·
+[Pocket Casts](https://pocketcasts.com/podcast/allswap-multichain-address-validator-security-podcast/eceeb1b0-ceb6-013f-067c-02ffe0ac0703) ·
+[Pearltrees](https://www.pearltrees.com/yaobawu66/cross-chain-developer-security/id111276969) ·
+[Rakuten Blog](https://plaza.rakuten.co.jp/allswapio/diary/202612100000/)
 
 `multichain-memo-address-validator` is a zero-dependency Go package (`github.com/mh185/multichain-memo-address-validator`) designed for pre-flight destination address format verification, encoding validation, and destination tag / memo enforcement across **46+ heterogeneous blockchain networks**.
 
